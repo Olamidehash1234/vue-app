@@ -1,36 +1,21 @@
 # vue-app
 
-This template should help get you started developing with Vue 3 in Vite.
+A Vue 3 + Vite starter project I used to learn Vue's single-file components and tooling.
 
-## Recommended IDE Setup
+## Tech stack
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue 3
+- Vite
+- ESLint
 
-## Customize configuration
+## Getting started
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+---
 
-```sh
-npm run lint
-```
-# vue-app
+Built by [Olamide M. Adeola](https://olamideadeola.cv/) · [GitHub](https://github.com/Olamidehash1234)
